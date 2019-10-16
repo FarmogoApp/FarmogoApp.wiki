@@ -50,6 +50,7 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
+| D |_Definir el planteamiento de las incidencias programadas_|_Jose Manuel Broto, Sergi Trujillo, Oriol Jorge y Ricard Zapater_|16-10-2019|
 | D |_Buscar info del NFC y confirmar que se puede utilizar como lector_|_Sergi Trujillo_|16-10-2019|
 | D |_Ha probado distintos programas para hacer el mookup eligiendo el adobe_|_Oriol Jorge_|16-10-2019|
 | T |_Crear repositorio de la app_|_Jose Manuel Broto_|16-10-2019|
