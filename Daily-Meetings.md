@@ -37,7 +37,6 @@ I: Information
 | Assistant  | Role  |  
 |---|---|
 | Sergi Trujillo | Developer  |
-| German Cardiel  | Developer  |
 | Oriol Jorge  | Developer  |
 | Ricard Zapater  | Developer  |   
 | Jose Manuel Broto |  Scrum Master |  
@@ -45,13 +44,19 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| _P1_ | _xxxxxxxx_ | _xxxxxxxxxxx_ | _xxxxxxxxxxxxxxxxxxx_|
-| _P2_ | _xxxxxxxxxxxxxxx_ | _xxxxxxxxxxxxx_ | _xxxxxxxxxxxxxxxxxx_ |
+| _P1_ | _Data model_ | _Sergi Trujillo_ | _No estaba clara el planteamiento de las incidencias programadas_|
 
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
+| D |_Buscar info del NFC y confirmar que se puede utilizar como lector_|_Sergi Trujillo_|16-10-2019|
+| D |_Ha probado distintos programas para hacer el mookup eligiendo el adobe_|_Oriol Jorge_|16-10-2019|
+| T |_Crear repositorio de la app_|_Jose Manuel Broto_|16-10-2019|
+| T |_Definir el Zenhub en el Github_|_Jose Manuel Broto_|16-10-2019|
+| T |_Definir el Zenhub en el Github_|_Jose Manuel Broto, Sergi Trujillo, Oriol Jorge y Ricard Zapater_|16-10-2019|
+| T |_Prototipo a papel de las pantallas de la aplicacion mobil_|_Jose Manuel Broto_|16-10-2019|
+
 
 
 T: Task
