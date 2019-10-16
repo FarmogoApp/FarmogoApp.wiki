@@ -57,6 +57,7 @@ I: Information
 | T |_Definir el Zenhub en el Github_|_Jose Manuel Broto_|16-10-2019|
 | T |_Definir el Zenhub en el Github_|_Jose Manuel Broto, Sergi Trujillo, Oriol Jorge y Ricard Zapater_|16-10-2019|
 | T |_Prototipo a papel de las pantallas de la aplicacion mobil_|_Jose Manuel Broto_|16-10-2019|
+| T |_Do some requeriments_|_Ricard Zapater_|16-10-2019|
 
 
 
