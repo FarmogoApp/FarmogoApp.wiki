@@ -1,6 +1,6 @@
 # Daily Meetings
 
-# Daily Meeting: DD-MM-YYYY
+# Daily Meeting: 15-10-2019
 
 | Assistant  | Role  |  
 |---|---|
