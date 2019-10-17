@@ -51,13 +51,14 @@ I: Information
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | D |_Definir el planteamiento de las incidencias programadas_|_Jose Manuel Broto, Sergi Trujillo, Oriol Jorge y Ricard Zapater_|16-10-2019|
-| D |_Buscar info del NFC y confirmar que se puede utilizar como lector_|_Sergi Trujillo_|16-10-2019|
-| D |_Ha probado distintos programas para hacer el mookup eligiendo el adobe_|_Oriol Jorge_|16-10-2019|
-| T |_Crear repositorio de la app_|_Jose Manuel Broto_|16-10-2019|
-| T |_Definir el Zenhub en el Github_|_Jose Manuel Broto_|16-10-2019|
-| T |_Definir el Zenhub en el Github_|_Jose Manuel Broto, Sergi Trujillo, Oriol Jorge y Ricard Zapater_|16-10-2019|
-| T |_Prototipo a papel de las pantallas de la aplicacion mobil_|_Jose Manuel Broto_|16-10-2019|
+| D |_Search NFC info and confirm that it can be used as a reader_|_Sergi Trujillo_|16-10-2019|
+| D |_He has tried different programs to make the mookup by choosing adobe_|_Oriol Jorge_|16-10-2019|
+| T |_Create app repository_|_Jose Manuel Broto_|16-10-2019|
+| T |_Define Zenhub in the Github_|_Jose Manuel Broto, Sergi Trujillo, Oriol Jorge y Ricard Zapater_|16-10-2019|
+| T |_Paper prototype of the mobile application screens_|_Jose Manuel Broto_|16-10-2019|
 | T |_Do some requeriments_|_Ricard Zapater_|16-10-2019|
+| T |_Star writing stories_|_Sergi Trujillo_|16-10-2019|
+| T |_Do app and web funcinal requeriments_|_Ricard Zapater, Jose Manuel Broto_|16-10-2019|
 
 
 
