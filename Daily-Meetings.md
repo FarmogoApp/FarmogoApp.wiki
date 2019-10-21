@@ -65,3 +65,38 @@ I: Information
 T: Task
 D: Decision
 I: Information
+
+# Daily Meetings
+
+# Daily Meeting: 21-10-2019
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer  |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Scrum Master |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+| _P1_ | _eliminar ficheros del idea_ | _Sergi Trujillo_ | __ |
+
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Do funcinal Requeriments | _Ricard Zapater, Jose Manuel Broto_ | 21-10-2019|
+| T | Do stories | _Sergi Trujillo_ | 21-10-2019|
+| T |Layouts y activity estadisticas de la granja y lista y busqueda de animales|_Sergi Trujillo_|21-10-2019|
+| T |Layouts y activity login y registro|_Ricard Zapater_|21-10-2019|
+| T |Layouts y activity de añadir explotacion y elegir explotacion|_Oriol Jorge_|21-10-2019|
+| T |Layouts y activity Alta y baja de una animal|_German Cardiel_|21-10-2019|
+| T |Layouts y activity de informacion de un animal y lista de animales sobre los que actuar|_Jose Manuel Broto_|21-10-2019|
+
+
+
+T: Task
+D: Decision
+I: Information
