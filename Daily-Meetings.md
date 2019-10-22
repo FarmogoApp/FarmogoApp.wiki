@@ -92,7 +92,7 @@ I: Information
 | T | Layouts and activities of the farm statistics, list and search of farm animals |_Sergi Trujillo_|21-10-2019|
 | T | Layouts login and register |_Ricard Zapater_|21-10-2019|
 | T | Layouts and activities of adding farm and choosing farm |_Oriol Jorge_|21-10-2019|
-| T | Layouts and activities register and unregister of an animal |_German Cardiel_|21-10-2019|
+| T | Layouts and activities register and unregister of an animal in progress |_German Cardiel_|21-10-2019|
 | T | Layouts and activities of animal information and list of animals to act on |_Jose Manuel Broto_|21-10-2019|
 
 
@@ -116,7 +116,7 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-
+| _P1_ | _Android version_ | _German Cardiel_ | _Android X change in manifest_ |
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
@@ -124,8 +124,13 @@ I: Information
 
 | T | Activities login and register |_Jose Manuel Broto_|22-10-2019|
 | T | Create app navigation with buttons |_Jose Manuel Broto_|22-10-2019|
-
-
+| T | Add some toast for a good feedback |_Jose Manuel Broto_|22-10-2019|
+| T | Data model in progress |_Sergi Trujillo_|22-10-2019|
+| T | improving user stories |_Ricard Zapater_|22-10-2019|
+| T | Arquitechture in progress |_Oriol Jorge_|22-10-2019|
+Layouts and activities register and unregister of an animal in progress
+| T | Layouts and activities register and unregister of an animal in progress |_German Cardiel_|22-10-2019|
 T: Task
 D: Decision
 I: Information
+
