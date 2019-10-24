@@ -60,8 +60,6 @@ I: Information
 | T |_Star writing stories_|_Sergi Trujillo_|16-10-2019|
 | T |_Do app and web funcinal requeriments_|_Ricard Zapater, Jose Manuel Broto_|16-10-2019|
 
-
-
 T: Task
 D: Decision
 I: Information
@@ -130,6 +128,7 @@ I: Information
 | T | Arquitechture in progress |_Oriol Jorge_|22-10-2019|
 Layouts and activities register and unregister of an animal in progress
 | T | Layouts and activities register and unregister of an animal in progress |_German Cardiel_|22-10-2019|
+
 T: Task
 D: Decision
 I: Information
