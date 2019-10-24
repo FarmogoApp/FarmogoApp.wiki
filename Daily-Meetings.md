@@ -155,7 +155,8 @@ I: Information
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 
-| T | Activities login and register |_Jose Manuel Broto_|23-10-2019|
+| T | Create animal incidence layout and recyclerview layout |_Jose Manuel Broto_|23-10-2019|
+| T | Create animal incidence layout and activity, change all the activities for extends AppCompactActivity  to add a navbar |_Jose Manuel Broto_|23-10-2019|
 | T | Technical document in progress |_Ricard Zapater_|23-10-2019|
 | T | Data model in progress |_Sergi Trujillo_|23-10-2019|
 | T | Start navigation schema between activities |_German Cardiel_|23-10-2019|
