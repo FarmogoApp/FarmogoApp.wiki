@@ -85,6 +85,7 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
+
 | T | Do funcinal Requeriments | _Ricard Zapater, Jose Manuel Broto_ | 21-10-2019|
 | T | Do stories | _Sergi Trujillo_ | 21-10-2019|
 | T | Layouts and activities of the farm statistics, list and search of farm animals |_Sergi Trujillo_|21-10-2019|
@@ -126,7 +127,6 @@ I: Information
 | T | Data model in progress |_Sergi Trujillo_|22-10-2019|
 | T | improving user stories |_Ricard Zapater_|22-10-2019|
 | T | Arquitechture in progress |_Oriol Jorge_|22-10-2019|
-Layouts and activities register and unregister of an animal in progress
 | T | Layouts and activities register and unregister of an animal in progress |_German Cardiel_|22-10-2019|
 
 T: Task
