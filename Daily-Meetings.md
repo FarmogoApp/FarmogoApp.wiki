@@ -146,7 +146,6 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| _P1_ | _Android version_ | _German Cardiel_ | _Android X change in manifest_ |
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
@@ -155,6 +154,39 @@ I: Information
 | T | Create animal incidence layout and activity, change all the activities for extends AppCompactActivity  to add a navbar |_Jose Manuel Broto_|23-10-2019|
 | T | Technical document in progress |_Ricard Zapater_|23-10-2019|
 | T | Data model in progress |_Sergi Trujillo_|23-10-2019|
+| T | Start navigation schema between activities |_German Cardiel_|23-10-2019|
+
+T: Task
+D: Decision
+I: Information
+
+# Daily Meetings
+
+# Daily Meeting: 28-10-2019
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer  |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Scrum Master |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Create animal incidence layout and recyclerview layout |_Jose Manuel Broto_|23-10-2019|
+| T | Create animal incidence layout and activity, change all the activities for extends AppCompactActivity  to add a navbar |_Jose Manuel Broto_|23-10-2019|
+
+| T | Revisar diagramas y documentacion |_Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
+| T | Technical document in progress |_Ricard Zapater_|28-10-2019|
+| T | acabar el documento de los modelos, plan economico, internacionalizacion aplicacion |_Sergi Trujillo_|28-10-2019|
+| T | incidencias, ordenar recogida de los chips, crear readme |_Oriol Jorge_|28-10-2019|
+
 | T | Start navigation schema between activities |_German Cardiel_|23-10-2019|
 
 T: Task
