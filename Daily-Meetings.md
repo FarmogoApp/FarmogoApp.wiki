@@ -184,10 +184,11 @@ I: Information
 
 | T | Revisar diagramas y documentacion |_Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
 | T | Technical document in progress |_Ricard Zapater_|28-10-2019|
-| T | acabar el documento de los modelos, plan economico, internacionalizacion aplicacion |_Sergi Trujillo_|28-10-2019|
+| T | acabar el documento de los modelos, plan economico, internacionalizacion aplicacion, añadir user stories, diseño numero de las casillas, back de la navbar |_Sergi Trujillo_|28-10-2019|
 | T | incidencias, ordenar recogida de los chips, crear readme |_Oriol Jorge_|28-10-2019|
+| D | puntuar las user stories usando en fibonacci |_Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
 
-| T | Start navigation schema between activities |_German Cardiel_|23-10-2019|
+| T | esquemas de navegacion, añadir pop up |_German Cardiel_|28-10-2019|
 
 T: Task
 D: Decision
