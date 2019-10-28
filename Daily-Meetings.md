@@ -50,11 +50,11 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| D |_Define the approach to scheduled incidents_|_Jose Manuel Broto, Sergi Trujillo, Oriol Jorge y Ricard Zapater_|16-10-2019|
+| D |_Define the approach to scheduled incidents_|_Jose Manuel Broto, Sergi Trujillo, Oriol Jorge and Ricard Zapater_|16-10-2019|
 | D |_Search NFC info and confirm that it can be used as a reader_|_Sergi Trujillo_|16-10-2019|
 | D |_He has tried different programs to make the mookup by choosing adobe_|_Oriol Jorge_|16-10-2019|
 | T |_Create app repository_|_Jose Manuel Broto_|16-10-2019|
-| T |_Define Zenhub in the Github_|_Jose Manuel Broto, Sergi Trujillo, Oriol Jorge y Ricard Zapater_|16-10-2019|
+| T |_Define Zenhub in the Github_|_Jose Manuel Broto, Sergi Trujillo, Oriol Jorge and Ricard Zapater_|16-10-2019|
 | T |_Paper prototype of the mobile application screens_|_Jose Manuel Broto_|16-10-2019|
 | T |_Do some requeriments_|_Ricard Zapater_|16-10-2019|
 | T |_Star writing stories_|_Sergi Trujillo_|16-10-2019|
@@ -85,7 +85,6 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-
 | T | Do funcinal Requeriments | _Ricard Zapater, Jose Manuel Broto_ | 21-10-2019|
 | T | Do stories | _Sergi Trujillo_ | 21-10-2019|
 | T | Layouts and activities of the farm statistics, list and search of farm animals |_Sergi Trujillo_|21-10-2019|
@@ -120,7 +119,6 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-
 | T | Activities login and register |_Jose Manuel Broto_|22-10-2019|
 | T | Create app navigation with buttons |_Jose Manuel Broto_|22-10-2019|
 | T | Add some toast for a good feedback |_Jose Manuel Broto_|22-10-2019|
@@ -153,7 +151,6 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-
 | T | Create animal incidence layout and recyclerview layout |_Jose Manuel Broto_|23-10-2019|
 | T | Create animal incidence layout and activity, change all the activities for extends AppCompactActivity  to add a navbar |_Jose Manuel Broto_|23-10-2019|
 | T | Technical document in progress |_Ricard Zapater_|23-10-2019|
