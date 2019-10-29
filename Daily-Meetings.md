@@ -179,9 +179,9 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Create animal incidence layout and recyclerview layout |_Jose Manuel Broto_|23-10-2019|
-| T | Create animal incidence layout and activity, change all the activities for extends AppCompactActivity  to add a navbar |_Jose Manuel Broto_|23-10-2019|
-
+| T | Modify farmStaticslayout adding new buttons, a recyclerview , a result of the animal scraping and a spinner to manage the explotations |_Jose Manuel Broto_|28-10-2019|
+| T | Add RecyclerView in animalList activity creating the specific adapter and the HistoryInfo class |_Jose Manuel Broto_|28-10-2019|
+| T | Add RecyclerView in animalinfo activity creating the specific adapter and the animalinfo class |_Jose Manuel Broto_|28-10-2019|
 | T | Revisar diagramas y documentacion |_Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
 | T | Technical document in progress |_Ricard Zapater_|28-10-2019|
 | T | acabar el documento de los modelos, plan economico, internacionalizacion aplicacion, añadir user stories, diseño numero de las casillas, back de la navbar |_Sergi Trujillo_|28-10-2019|
