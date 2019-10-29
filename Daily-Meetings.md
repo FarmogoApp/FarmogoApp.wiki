@@ -212,7 +212,7 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T |  |_Jose Manuel Broto_|29-10-2019|
+| T | Fix error navigation, change all recyclerviews layouts add economic viability tables from excel to latex |_Jose Manuel Broto_|29-10-2019|
 ater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
 | T | Technical document in progress |_Ricard Zapater_|28-10-2019|
 | T |  |_Sergi Trujillo_|29-10-2019|
