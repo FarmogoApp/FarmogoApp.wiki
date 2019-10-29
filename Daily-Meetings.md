@@ -193,4 +193,34 @@ T: Task
 D: Decision
 I: Information
 
+# Daily Meetings
+
+# Daily Meeting: 29-10-2019
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer  |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Scrum Master |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+| _P1_ | _RecyclerView android version_ | _Jose Manuel Broto_ | _Problems with recyclerview android X version_ |
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T |  |_Jose Manuel Broto_|29-10-2019|
+ater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
+| T | Technical document in progress |_Ricard Zapater_|28-10-2019|
+| T |  |_Sergi Trujillo_|29-10-2019|
+| T |  |_Oriol Jorge_|29-10-2019|
+| D | Rate user stories using the fibonacci scale | _Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge_ |29-10-2019|
+| T |  |_German Cardiel_|29-10-2019|
+
+T: Task
+D: Decision
+I: Information
 
