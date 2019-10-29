@@ -182,13 +182,12 @@ I: Information
 | T | Modify farmStaticslayout adding new buttons, a recyclerview , a result of the animal scraping and a spinner to manage the explotations |_Jose Manuel Broto_|28-10-2019|
 | T | Add RecyclerView in animalList activity creating the specific adapter and the HistoryInfo class |_Jose Manuel Broto_|28-10-2019|
 | T | Add RecyclerView in animalinfo activity creating the specific adapter and the animalinfo class |_Jose Manuel Broto_|28-10-2019|
-| T | Revisar diagramas y documentacion |_Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
+| T | Review diagrams and documentation |_Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
 | T | Technical document in progress |_Ricard Zapater_|28-10-2019|
-| T | acabar el documento de los modelos, plan economico, internacionalizacion aplicacion, añadir user stories, diseño numero de las casillas, back de la navbar |_Sergi Trujillo_|28-10-2019|
-| T | incidencias, ordenar recogida de los chips, crear readme |_Oriol Jorge_|28-10-2019|
-| D | puntuar las user stories usando en fibonacci |_Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
-
-| T | esquemas de navegacion, añadir pop up |_German Cardiel_|28-10-2019|
+| T | Finish the document of the models, economic plan, internationalization application, add user stories, design animal number format of the boxes, back of the navbar |_Sergi Trujillo_|28-10-2019|
+| T | Incidencies, order collection of chips, add readme |_Oriol Jorge_|28-10-2019|
+| D | Rate user stories using the fibonacci scale |_Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
+| T | Navigation schema, add a popup to choose to register or unregister animal |_German Cardiel_|28-10-2019|
 
 T: Task
 D: Decision
