@@ -213,8 +213,8 @@ I: Information
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Fix error navigation, change all recyclerviews layouts add economic viability tables from excel to latex |_Jose Manuel Broto_|29-10-2019|
-ater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
-| T | Technical document in progress |_Ricard Zapater_|28-10-2019|
+ater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge_ |29-10-2019|
+| T | Technical document in progress |_Ricard Zapater_|29-10-2019|
 | T |  |_Sergi Trujillo_|29-10-2019|
 | T |  |_Oriol Jorge_|29-10-2019|
 | D | Rate user stories using the fibonacci scale | _Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge_ |29-10-2019|
