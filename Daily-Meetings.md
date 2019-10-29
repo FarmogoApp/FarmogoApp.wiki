@@ -214,7 +214,7 @@ I: Information
 |---|---|---|---|
 | T | Fix error navigation, change all recyclerviews layouts add economic viability tables from excel to latex |_Jose Manuel Broto_|29-10-2019|
 | T | Technical document in progress |_Ricard Zapater_|29-10-2019|
-| T | poner flechas en el datamodel |_Sergi Trujillo_|29-10-2019|
+| T | poner flechas en el datamodel, multiplicity en el datamodel |_Sergi Trujillo_|29-10-2019|
 | T | incidencias arreglar el pesaje, traducciones, botone incidend¡cias |_Oriol Jorge_|29-10-2019|
 | T | acabar navegacion, mover la navegacion de altas y bajas |_German Cardiel_|29-10-2019|
 
