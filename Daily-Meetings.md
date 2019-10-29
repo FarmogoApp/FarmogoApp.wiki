@@ -213,12 +213,10 @@ I: Information
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Fix error navigation, change all recyclerviews layouts add economic viability tables from excel to latex |_Jose Manuel Broto_|29-10-2019|
-ater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge_ |29-10-2019|
 | T | Technical document in progress |_Ricard Zapater_|29-10-2019|
-| T |  |_Sergi Trujillo_|29-10-2019|
-| T |  |_Oriol Jorge_|29-10-2019|
-| D | Rate user stories using the fibonacci scale | _Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge_ |29-10-2019|
-| T |  |_German Cardiel_|29-10-2019|
+| T | poner flechas en el datamodel |_Sergi Trujillo_|29-10-2019|
+| T | incidencias arreglar el pesaje, traducciones, botone incidend¡cias |_Oriol Jorge_|29-10-2019|
+| T | acabar navegacion, mover la navegacion de altas y bajas |_German Cardiel_|29-10-2019|
 
 T: Task
 D: Decision
