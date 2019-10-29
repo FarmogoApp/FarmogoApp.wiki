@@ -175,7 +175,7 @@ I: Information
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-
+| _P1_ | _RecyclerView android version_ | _Jose Manuel Broto_ | _Problems with recyclerview android X version_ |
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
@@ -186,7 +186,7 @@ I: Information
 | T | Technical document in progress |_Ricard Zapater_|28-10-2019|
 | T | Finish the document of the models, economic plan, internationalization application, add user stories, design animal number format of the boxes, back of the navbar |_Sergi Trujillo_|28-10-2019|
 | T | Incidencies, order collection of chips, add readme |_Oriol Jorge_|28-10-2019|
-| D | Rate user stories using the fibonacci scale |_Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
+| D | Rate user stories using the fibonacci scale | _Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge_ |28-10-2019|
 | T | Navigation schema, add a popup to choose to register or unregister animal |_German Cardiel_|28-10-2019|
 
 T: Task
