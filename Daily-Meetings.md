@@ -182,7 +182,7 @@ I: Information
 | T | Modify farmStaticslayout adding new buttons, a recyclerview , a result of the animal scraping and a spinner to manage the explotations |_Jose Manuel Broto_|28-10-2019|
 | T | Add RecyclerView in animalList activity creating the specific adapter and the HistoryInfo class |_Jose Manuel Broto_|28-10-2019|
 | T | Add RecyclerView in animalinfo activity creating the specific adapter and the animalinfo class |_Jose Manuel Broto_|28-10-2019|
-| T | Review diagrams and documentation |_Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge _|28-10-2019|
+| T | Review diagrams and documentation | _Ricard Zapater, Jose Manuel Broto, Sergi Trujillo, German Cardiel, Oriol Jorge_ |28-10-2019|
 | T | Technical document in progress |_Ricard Zapater_|28-10-2019|
 | T | Finish the document of the models, economic plan, internationalization application, add user stories, design animal number format of the boxes, back of the navbar |_Sergi Trujillo_|28-10-2019|
 | T | Incidencies, order collection of chips, add readme |_Oriol Jorge_|28-10-2019|
