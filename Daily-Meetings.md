@@ -240,7 +240,7 @@ I: Information
 |---|---|---|---|
 
 | T | Investigate NFC technology |_Sergi Trujillo_|4-11-2019|
-| T | incidencias arreglar el pesaje, traducciones, botone incidend¡cias |_Oriol Jorge, Sergi Trujillo, German Cardiel, Jose Manuel Broto, Ricard Zapater_|4-11-2019|
+| T | Prepare and do Sprint 1 presentation |_Oriol Jorge, Sergi Trujillo, German Cardiel, Jose Manuel Broto, Ricard Zapater_|4-11-2019|
 
 
 T: Task
