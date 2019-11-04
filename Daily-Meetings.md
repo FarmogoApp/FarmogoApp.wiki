@@ -222,3 +222,27 @@ T: Task
 D: Decision
 I: Information
 
+# Daily Meeting: 4-11-2019
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer  |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Scrum Master |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+
+| T | Investigate NFC technology |_Sergi Trujillo_|4-11-2019|
+| T | incidencias arreglar el pesaje, traducciones, botone incidend¡cias |_Oriol Jorge, Sergi Trujillo, German Cardiel, Jose Manuel Broto, Ricard Zapater_|4-11-2019|
+
+
+T: Task
+D: Decision
+I: Information
