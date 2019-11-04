@@ -1,0 +1,10 @@
+# Sprint 1
+
+## Sprint Review
+- Improve usability, so the users know when they can scan the NFC tags.
+- Use the same color gamut in the app interface.
+- Add event from the animal page.
+
+## Sprint Retrospective
+- Agree on a coding style guide, so we develop in a similar way.
+- Agree on a collaboration guide, so we are more organized.
