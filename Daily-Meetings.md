@@ -246,3 +246,28 @@ I: Information
 T: Task
 D: Decision
 I: Information
+
+# Daily Meeting: 5-11-2019
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Scrum Master |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+
+| T | Complete Data Model |_Ricard Zapater_|5-11-2019|
+| T | Investigate  Firebase auth with MongoDB |_Oriol Jorge_|5-11-2019|
+| T | Thinking about the backend architecture |_Sergi Trujillo, Jose Manuel Broto_|5-11-2019|
+
+
+T: Task
+D: Decision
+I: Information
