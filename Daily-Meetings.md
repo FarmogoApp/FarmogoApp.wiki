@@ -226,11 +226,11 @@ I: Information
 
 | Assistant  | Role  |  
 |---|---|
-| Sergi Trujillo | Developer  |
+| Sergi Trujillo | Scrum Master |
 | German Cardiel  | Developer  |
 | Oriol Jorge  | Developer  |
 | Ricard Zapater  | Developer  |   
-| Jose Manuel Broto |  Scrum Master |  
+| Jose Manuel Broto |  Developer |  
 
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
@@ -238,7 +238,6 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-
 | T | Investigate NFC technology |_Sergi Trujillo_|4-11-2019|
 | T | Prepare and do Sprint 1 presentation |_Oriol Jorge, Sergi Trujillo, German Cardiel, Jose Manuel Broto, Ricard Zapater_|4-11-2019|
 
@@ -251,10 +250,10 @@ I: Information
 
 | Assistant  | Role  |  
 |---|---|
-| Sergi Trujillo | Developer  |
+| Sergi Trujillo | Scrum Master |
 | Oriol Jorge  | Developer  |
 | Ricard Zapater  | Developer  |   
-| Jose Manuel Broto |  Scrum Master |  
+| Jose Manuel Broto |  Developer   |  
 
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
@@ -262,7 +261,6 @@ I: Information
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-
 | T | Complete Data Model |_Ricard Zapater_|5-11-2019|
 | T | Investigate  Firebase auth with MongoDB |_Oriol Jorge_|5-11-2019|
 | T | Thinking about the backend architecture |_Sergi Trujillo, Jose Manuel Broto_|5-11-2019|
@@ -271,3 +269,27 @@ I: Information
 T: Task
 D: Decision
 I: Information
+
+# Daily Meeting: 6-11-2019
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Scrum Master |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Define Rest functions |_Ricard Zapater, Oriol Jorge_|6-11-2019|
+| T | Create Backend project |_Sergi Trujillo, Jose Manuel Broto_|6-11-2019|
+
+T: Task
+D: Decision
+I: Information
+
