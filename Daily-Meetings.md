@@ -293,3 +293,47 @@ T: Task
 D: Decision
 I: Information
 
+
+
+
+
+# Daily Meeting: 11-11-2019
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Scrum Master |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Android coding style guide |_Oriol Jorge_|11-11-2019|
+| T | Frontend of AnimalType. Created some User Stories  |_Sergi Trujillo_|11-11-2019|
+| T | Created Data models |_German Cardiel_|11-11-2019|
+| T | Structure of the web interface. Talk with a veterinary to get feedback of the app and the web. Improved Android UI |_Jose Manuel Broto_|11-11-2019|
+| T | MongoDB connection. DAO, Service and REST API of AnimalType |_Ricard Zapater_|11-11-2019|
+
+T: Task
+D: Decision
+I: Information
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
