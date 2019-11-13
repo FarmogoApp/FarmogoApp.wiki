@@ -332,6 +332,76 @@ I: Information
 
 
 
+# Daily Meeting: 12-11-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Scrum Master |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Assist to GFT presentation. Work on the economic viability |_Oriol Jorge_|12-11-2019|
+| T | Assist to GFT presentation. Investigate Morphia. |_Sergi Trujillo_|12-11-2019|
+| T | Assist to GFT presentation. |_German Cardiel_|12-11-2019|
+| T | Assist to GFT presentation. Add incidence button in Android App. Create some user stories. |_Jose Manuel Broto_|12-11-2019|
+| T | Assist to GFT presentation. Investigate Morphia. |_Ricard Zapater_|12-11-2019|
+
+T: Task
+D: Decision
+I: Information
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Daily Meeting: 13-11-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Scrum Master |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Prepare technical document. |_Oriol Jorge_|13-11-2019|
+| T | Implement MongoDB connection with the native implementation. |_Sergi Trujillo_|13-11-2019|
+| T | Investigate plot graphics |_German Cardiel_|13-11-2019|
+| T | Improve Android Styles |_Jose Manuel Broto_|13-11-2019|
+| T | Investigate Wildfly config properties |_Ricard Zapater_|13-11-2019|
+
+T: Task
+D: Decision
+I: Information
+
+
+
+
+
+
+
 
 
 
