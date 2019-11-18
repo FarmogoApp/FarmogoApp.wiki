@@ -401,6 +401,37 @@ I: Information
 
 
 
+# Daily Meeting: 18-11-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Scrum Master |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+| Slides were not understood |Economic viavility |_Oriol Jorge_| Send email to Esteve |
+| Need help with some details of Animal List and Animal Data | Animal Views |_Ricard Zapater_| |
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Economic viability |_Oriol Jorge_|18-11-2019|
+| T | Layout. Incidence views |_Sergi Trujillo_|13-11-2019|
+| T | Login view, Statistics view |_German Cardiel_|13-11-2019|
+| T | Rest AnimalType. Investigate android client rest api |_Jose Manuel Broto_|13-11-2019|
+| T | Animal List and Animal Data Views, services and dao |_Ricard Zapater_|13-11-2019|
+
+T: Task
+D: Decision
+I: Information
+
+
+
 
 
 
