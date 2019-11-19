@@ -421,14 +421,43 @@ I: Information
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Economic viability |_Oriol Jorge_|18-11-2019|
-| T | Layout. Incidence views |_Sergi Trujillo_|13-11-2019|
-| T | Login view, Statistics view |_German Cardiel_|13-11-2019|
-| T | Rest AnimalType. Investigate android client rest api |_Jose Manuel Broto_|13-11-2019|
-| T | Animal List and Animal Data Views, services and dao |_Ricard Zapater_|13-11-2019|
+| T | Layout. Incidence views |_Sergi Trujillo_|18-11-2019|
+| T | Login view, Statistics view |_German Cardiel_|18-11-2019|
+| T | Rest AnimalType. Investigate android client rest api |_Jose Manuel Broto_|18-11-2019|
+| T | Animal List and Animal Data Views, services and dao |_Ricard Zapater_|18-11-2019|
 
 T: Task
 D: Decision
 I: Information
+
+
+# Daily Meeting: 19-11-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Scrum Master |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Economic viability |_Oriol Jorge_|19-11-2019|
+| T | Change library of REST (JAX-RS) |_Sergi Trujillo_|19-11-2019|
+| T | Login Backend |_German Cardiel_|19-11-2019|
+| T | Rest Farm and ConfigCounter |_Jose Manuel Broto_|19-11-2019|
+| T | Improve AnimalList and AnimalData |_Ricard Zapater_|19-11-2019|
+
+T: Task
+D: Decision
+I: Information
+
 
 
 
