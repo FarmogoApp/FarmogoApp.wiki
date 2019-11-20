@@ -458,7 +458,31 @@ T: Task
 D: Decision
 I: Information
 
+# Daily Meeting: 20-11-2019 
 
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Scrum Master |
+| German Cardiel  | Developer  |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Economic viability & REST Test to fill database |_Oriol Jorge_|20-11-2019|
+| T | Create admin web |_Sergi Trujillo_|20-11-2019|
+| T | Improve ConfigCounter & Create MarketHistory part |_Jose Manuel Broto_|20-11-2019|
+| T | Fix bugs of AnimalList and AnimalData |_Ricard Zapater_|20-11-2019|
+
+T: Task
+D: Decision
+I: Information
 
 
 
