@@ -489,5 +489,59 @@ I: Information
 
 
 
+# Daily Meeting: 25-11-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Scrum Master |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+
+
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Meet with Esteve to review the economic viability. Documentation of the economic viability. |_Oriol Jorge_|25-11-2019|
+| T | Mock of login. Improve UI. Fix general bugs. |_Sergi Trujillo_|25-11-2019|
+| T | Meet with Esteve to review the economic viability. Farm management. Review Data Model.|_Jose Manuel Broto_|25-11-2019|
+| T | Improve Animal views. General documentation. |_Ricard Zapater_|25-11-2019|
+
+T: Task
+D: Decision
+I: Information
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
