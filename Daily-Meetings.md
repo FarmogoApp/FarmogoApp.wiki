@@ -523,6 +523,55 @@ I: Information
 
 
 
+# Daily Meeting: 26-11-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Scrum Master |
+| Oriol Jorge  | Developer  |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+
+
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | General documentation and presentation. |_Oriol Jorge_|26-11-2019|
+| T | Fix general bugs. |_Sergi Trujillo_|26-11-2019|
+| T | Finish Farm management. |_Jose Manuel Broto_|26-11-2019|
+| T | General documentation. |_Ricard Zapater_|26-11-2019|
+
+T: Task
+D: Decision
+I: Information
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
