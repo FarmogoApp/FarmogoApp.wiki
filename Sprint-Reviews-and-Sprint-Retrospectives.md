@@ -8,3 +8,12 @@
 ## Sprint Retrospective
 - Agree on a coding style guide, so we develop in a similar way.
 - Agree on a collaboration guide, so we are more organized.
+
+# Sprint 2
+
+## Sprint Review
+- Improve last year of economic viabilty
+- Try to do official documents of cows
+
+## Sprint Retrospective
+- Solve the problems between us ASAP
