@@ -17,3 +17,4 @@
 
 ## Sprint Retrospective
 - Solve the problems between us ASAP
+- Try to estimate our tasks
