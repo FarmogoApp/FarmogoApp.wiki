@@ -571,9 +571,9 @@ I: Information
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | T | Android firebase login |_Oriol Jorge_|02-12-2019|
-| T | Official dataSheet of movement animals|_Sergi Trujillo_|26-11-2019|
-| T | Group incidences and create birth android |_Jose Manuel Broto_|26-11-2019|
-| T | Start i18n |_Ricard Zapater_|26-11-2019|
+| T | Official dataSheet of movement animals|_Sergi Trujillo_|02-12-2019|
+| T | Group incidences and create birth android |_Jose Manuel Broto_|02-12-2019|
+| T | Start i18n |_Ricard Zapater_|02-12-2019|
 
 T: Task
 D: Decision
