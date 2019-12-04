@@ -607,41 +607,30 @@ D: Decision
 I: Information
 
 
+# Daily Meeting: 04-12-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer |
+| Oriol Jorge  | Scrum Master |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
 
 
 
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Android firebase login |_Oriol Jorge_|04-12-2019|
+| T | Working on login firebase and rest login and session control |_Sergi Trujillo_|04-12-2019|
+| T | Create Birth incidence and animal farm book |_Jose Manuel Broto_|04-12-2019|
+| T | Create Birth incidence and animal farm book |_Ricard Zapater_|04-12-2019|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+T: Task
+D: Decision
+I: Information
 
