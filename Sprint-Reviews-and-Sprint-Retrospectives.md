@@ -18,4 +18,4 @@
 ## Sprint Retrospective
 - Solve the problems between us ASAP
 - Try to estimate our reachable work
-- We have used Google Docs to manage our main tasks
+- We have used Google Docs to manage our main tasks so that we can collaborate at the same time
