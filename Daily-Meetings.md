@@ -634,3 +634,31 @@ T: Task
 D: Decision
 I: Information
 
+# Daily Meeting: 09-12-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer |
+| Oriol Jorge  | Scrum Master |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+
+
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Android statistics and farms activity and prepare server |_Oriol Jorge_|09-12-2019|
+| T | REST backend, web backend, i18n, document rest service, NFC android, Incidence service |_Sergi Trujillo_|09-12-2019|
+| T | Design Android Layouts |_Jose Manuel Broto_|09-12-2019|
+| T | Work on animal register |_Ricard Zapater_|09-12-2019|
+
+T: Task
+D: Decision
+I: Information
+
+
