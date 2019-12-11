@@ -661,4 +661,56 @@ T: Task
 D: Decision
 I: Information
 
+# Daily Meeting: 10-12-2019 
 
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer |
+| Oriol Jorge  | Scrum Master |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+
+
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Farm Last incidence android and statistics farm |_Oriol Jorge_|10-12-2019|
+| T | Working on global data and cache |_Sergi Trujillo_|10-12-2019|
+| T | Design Android Layouts Incidence |_Jose Manuel Broto_|10-12-2019|
+| T | Work on animal register |_Ricard Zapater_|10-12-2019|
+
+T: Task
+D: Decision
+I: Information
+
+# Daily Meeting: 11-12-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer |
+| Oriol Jorge  | Scrum Master |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+
+
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Farm Last incidence android and statistics farm |_Oriol Jorge_|11-12-2019|
+| T | Working on global data and cache |_Sergi Trujillo_|11-12-2019|
+| T | Design Android Layouts Incidence |_Jose Manuel Broto_|11-12-2019|
+| T | Work on animal register |_Ricard Zapater_|11-12-2019|
+
+T: Task
+D: Decision
+I: Information
