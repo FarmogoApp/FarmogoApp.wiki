@@ -714,3 +714,35 @@ I: Information
 T: Task
 D: Decision
 I: Information
+
+
+
+
+
+# Daily Meeting: 16-12-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer |
+| Oriol Jorge  | Scrum Master |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+
+
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Animal info. Add and edit farms and hierarchy. Farm stats. LogOut and clear cache. |_Oriol Jorge_|16-12-2019|
+| T | Global data. Cart management and functionality. Add letter to races. Generate official document. Filter animals. Animal info. |_Sergi Trujillo_|16-12-2019|
+| T | Make all layouts scrollables. Finish UI design. Add incidencies. |_Jose Manuel Broto_|16-12-2019|
+| T | Push notifications. Documentation. |_Ricard Zapater_|16-12-2019|
+
+T: Task
+D: Decision
+I: Information
+
