@@ -746,3 +746,30 @@ T: Task
 D: Decision
 I: Information
 
+# Daily Meeting: 17-12-2019 
+
+| Assistant  | Role  |  
+|---|---|
+| Sergi Trujillo | Developer |
+| Oriol Jorge  | Scrum Master |
+| Ricard Zapater  | Developer  |   
+| Jose Manuel Broto |  Developer  |  
+
+## Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+
+
+
+## Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Animal history click to animal and farm managment |_Oriol Jorge_|17-12-2019|
+| T | User issue |_Sergi Trujillo_|17-12-2019|
+| T | Working on incidence birth |_Jose Manuel Broto_|17-12-2019|
+| T | Documentation. |_Ricard Zapater_|17-12-2019|
+
+T: Task
+D: Decision
+I: Information
+
