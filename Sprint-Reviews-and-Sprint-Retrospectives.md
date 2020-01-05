@@ -22,7 +22,8 @@
 
 
 # Sprint 3
-## Sprint Review
+
+## Sprint Review
 - Separate the presentation of the app and the website.
 - Improve the UI of the app with icons.
 - When a user doesn't have any farm, redirect him to create a farm.
@@ -31,7 +32,7 @@
 - Solve minor bugs.
 
 
-## Sprint Retrospective
+## Sprint Retrospective
 - When assigning tasks, try to keep in mind the dependency between them.
 - Make more thorough tests.
 
