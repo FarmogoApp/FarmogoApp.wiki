@@ -19,3 +19,20 @@
 - Solve the problems between us ASAP
 - Try to estimate our reachable work
 - We have used Google Docs to manage our main tasks so that we can collaborate at the same time
+
+
+# Sprint 3
+## Sprint Review
+- Separate the presentation of the app and the website.
+- Improve the UI of the app with icons.
+- When a user doesn't have any farm, redirect him to create a farm.
+- Review the incidences that can be done in bulk or one at a time.
+- Restrict the gender of the animal types.
+- Solve minor bugs.
+
+
+## Sprint Retrospective
+- When assigning tasks, try to keep in mind the dependency between them.
+- Make more thorough tests.
+
+
